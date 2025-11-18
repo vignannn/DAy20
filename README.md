@@ -1,0 +1,3 @@
+This program is a function-based warehouse management system that handles up to 20 products using only numeric data. It uses 1D arrays to store product ID, quantity, and price, and a 3×3 2D array for rack stock distribution. The system is controlled through a menu-driven loop and all operations are implemented using functions for better modularity.
+
+The user can add new products with validation, search products by ID, update quantities without allowing negative stock, generate rack analytics (max/min/total), compute stock value for each product, and display all products in tabular format. The code uses loops, conditions, and arrays effectively along with function prototypes to ensure clean structure and reusability.
